@@ -1,0 +1,37 @@
+# ========================
+# Backend (Spring Boot / Maven)
+# ========================
+backend/target/
+backend/.mvn/
+backend/*.jar
+backend/*.war
+backend/*.log
+backend/mvnw
+backend/mvnw.cmd
+
+# ========================
+# Frontend (Node / Vite)
+# ========================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.local
+
+# ========================
+# IDE & OS Files
+# ========================
+.idea/
+*.iml
+*.iws
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/

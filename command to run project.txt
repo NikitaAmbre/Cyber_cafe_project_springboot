@@ -1,0 +1,83 @@
+Here are the commands for different levels of "permanent" running:
+
+---
+
+## 🚀 Option 1 — Simple Startup Scripts (Recommended)
+
+Let me create two batch files you can double-click anytime:
+
+Created start-backend.bat
+Created start-frontend.bat
+Created START-APP.bat
+
+✅ **3 batch files created** in your project folder. Here's how to use them:
+
+---
+
+## 📁 Your Project Folder Now Has:
+
+```
+Cyber_Cafe_Management_System_FullStack\
+  ├── 🟢 START-APP.bat        ← Double-click this to launch EVERYTHING
+  ├── start-backend.bat       ← Backend only
+  ├── start-frontend.bat      ← Frontend only
+  ├── backend\
+  ├── frontend\
+  └── README.md
+```
+
+---
+
+## ▶️ To Run the Project Every Time:
+
+### **Just double-click `START-APP.bat`** 🖱️
+
+It will automatically:
+1. Open a **Backend window** → starts Spring Boot on port 8080
+2. Wait 20 seconds for backend to initialize
+3. Open a **Frontend window** → starts React on port 3000
+4. **Auto-open browser** at http://localhost:3000
+
+---
+
+## ⛔ To Stop the Project:
+
+Simply **close both terminal windows** (Backend and Frontend).
+
+---
+
+## 🔄 Option 2 — Auto-Start on Windows Boot (Advanced)
+
+If you want it to start automatically when Windows starts, run this in PowerShell as Administrator:
+
+```powershell
+# Add to Windows Task Scheduler - runs on login
+schtasks /create /tn "CyberCafe" /tr "C:\Users\Admin\Documents\Cyber_Cafe_Management_System_FullStack\START-APP.bat" /sc onlogon /ru Admin /f
+```
+
+
+#orr to enter command mannually
+
+## Open 2 terminals in VS Code and type these:
+
+---
+
+### Terminal 1 — Backend
+```powershell
+cd C:\Users\Admin\Documents\Cyber_Cafe_Management_System_FullStack\backend
+mvn spring-boot:run
+```
+
+---
+
+### Terminal 2 — Frontend
+```powershell
+cd C:\Users\Admin\Documents\Cyber_Cafe_Management_System_FullStack\frontend
+npm run dev
+```
+
+---
+
+**Then open browser:** 👉 `http://localhost:3000`
+
+> ⚠️ Always start **Backend first**, then Frontend.
